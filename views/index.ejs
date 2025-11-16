@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="bi bi-mortarboard-fill"></i> KRU NSRU
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about">เกี่ยวกับ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact">ติดต่อ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-primary mb-4">
+                        <%= message %>
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        ระบบจัดการข้อมูลสำหรับนักศึกษาและอาจารย์ มหาวิทยาลัยราชภัฏนครศรีธรรมราช
+                    </p>
+                    <div class="d-grid gap-2 d-md-flex">
+                        <button class="btn btn-primary btn-lg px-4 me-md-2" type="button">
+                            <i class="bi bi-play-circle"></i> เริ่มต้นใช้งาน
+                        </button>
+                        <button class="btn btn-outline-secondary btn-lg px-4" type="button">
+                            <i class="bi bi-info-circle"></i> เรียนรู้เพิ่มเติม
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://via.placeholder.com/500x400/0d6efd/ffffff?text=KRU+NSRU" 
+                         class="img-fluid rounded shadow" alt="Hero Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="fw-bold">ฟีเจอร์หลัก</h2>
+                    <p class="text-muted">คุณสมบัติที่โดดเด่นของระบบ</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="bi bi-speedometer2 text-primary fs-1"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">รวดเร็ว</h5>
+                            <p class="card-text text-muted">
+                                ระบบที่ตอบสนองอย่างรวดเร็ว เข้าถึงข้อมูลได้ทันที
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="bi bi-shield-check text-success fs-1"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">ปลอดภัย</h5>
+                            <p class="card-text text-muted">
+                                ระบบรักษาความปลอดภัยข้อมูลระดับสูง
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center p-4">
+                            <div class="feature-icon bg-warning bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="bi bi-phone text-warning fs-1"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">ใช้งานง่าย</h5>
+                            <p class="card-text text-muted">
+                                ออกแบบให้ใช้งานง่าย รองรับทุกอุปกรณ์
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section bg-primary text-white py-5">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold">1,500+</h2>
+                    <p class="mb-0">นักศึกษา</p>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold">200+</h2>
+                    <p class="mb-0">อาจารย์</p>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold">50+</h2>
+                    <p class="mb-0">หลักสูตร</p>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold">99%</h2>
+                    <p class="mb-0">ความพึงพอใจ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-mortarboard-fill"></i> KRU NSRU</h5>
+                    <p class="text-muted">มหาวิทยาลัยราชภัฏนครศรีธรรมราช</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-muted mb-0">
+                        &copy; 2025 KRU NSRU. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
